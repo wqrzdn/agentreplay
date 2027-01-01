@@ -1,0 +1,2 @@
+# Session logs are byte-exact, hash-chained data: never convert line endings.
+*.jsonl binary

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AgentReplay comparison</title>
+<style>body{font-family:sans-serif;margin:2em}table{border-collapse:collapse}th,td{border:1px solid #999;padding:4px 8px;text-align:left}th{background:#eee}.same{color:#060}.diff{color:#900}</style></head>
+<body>
+<h1>AgentReplay comparison</h1>
+<p>A (baseline): <code>runs/v1</code><br>B (candidate): <code>runs/v2</code></p>
+<p class="diff"><strong>DIFFERENT: A has 3 tool calls, B has 3</strong></p>
+<p>First divergence: changed_input <code>fs.read</code> - input differs: A=&#x27;a&#x27; B=&#x27;b&#x27;</p>
+<table>
+<tr><th>Kind</th><th>A#</th><th>B#</th><th>Call</th><th>Detail</th></tr>
+<tr><td>changed_input</td><td>2</td><td>2</td><td>fs.read</td><td>input differs: A=&#x27;a&#x27; B=&#x27;b&#x27;</td></tr>
+<tr><td>removed</td><td>3</td><td>-</td><td>shell.run</td><td>only in A</td></tr>
+<tr><td>added</td><td>-</td><td>3</td><td>ev|il&lt;b&gt;</td><td>pipe | and &lt;script&gt;x&lt;/script&gt; &amp; more</td></tr>
+</table>
+</body>
+</html>
