@@ -11,19 +11,7 @@ dist/
 htmlcov/
 
 # local working files
-CLAUDE.md
-MILESTONES.md
-PROGRESS.md
-EVIDENCE.md
-REVIEW.md
-PROJECT_STATE.md
-SESSION_HANDOFF.md
-DOUBT.md
-verify.py
 run_loop.sh
 run_loop.ps1
-.loop/
-.claude/
-STOP
 STOP-NOW
 .perf_tmp/
